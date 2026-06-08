@@ -1,8 +1,23 @@
-## 👋🏻 Hoii, I'm Eshita — a second-year BSc student passionate about tech, programming, and continuous learning.
+## 👋 Hoi, I'm Eshita Kolay
 
-🎓 Currently pursuing my Bachelor's in Information Technology  
-💻 Interested in **Web Development** | **Software Development**  
-🧠 Skills: `C`, `C++`, `JavaScript`, `HTML`, `CSS`, `PL/SQL`  
-🌱 Currently learning: `Python`, `PHP`, `Git/GitHub`, and diving deeper into `C++`  
+🎓 Third-year BSc Information Technology Student
 
-📚 Always open to learning, collaborating, and contributing to open source!
+I enjoy exploring the intersection of **design, development, and problem-solving**. From designing intuitive user interfaces to building responsive web experiences, I'm constantly learning and experimenting with new ideas.
+
+### 🎨 Design & Development
+
+`Figma` • `HTML` • `CSS` • `JavaScript` • `PL/SQL`
+
+### 🌱 Currently Learning
+
+`Python` • `PHP` • `React`
+
+### 🎯 Interests
+
+* UI/UX Design
+* Frontend Development
+* Web Development
+* Design Systems
+* Creative Problem Solving
+
+✨ Turning ideas into meaningful digital experiences, one project at a time.
