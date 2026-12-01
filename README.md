@@ -10,7 +10,7 @@ I enjoy exploring the intersection of **design, development, and problem-solving
 
 ### 🌱 Currently Learning
 
-`Python` • `PHP` • `React`
+`JAVA` • `Python` • `UX elements`
 
 ### 🎯 Interests
 
