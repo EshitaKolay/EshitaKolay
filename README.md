@@ -10,14 +10,13 @@ I enjoy exploring the intersection of **design, development, and problem-solving
 
 ### 🌱 Currently Learning
 
-`JAVA` • `Python` • `UX elements`
+`Java` • `Python` • `UX Elements`
 
 ### 🎯 Interests
 
-* UI/UX Design
-* Frontend Development
-* Web Development
-* Design Systems
+* UI/UX Design(Design Systems)
+* Full-Stack Web Development (Frontend & Backend)
+* Data Analytics
 * Creative Problem Solving
 
 ✨ Turning ideas into meaningful digital experiences, one project at a time.
